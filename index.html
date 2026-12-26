@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Angel DigiSign | Webbdesign och hemsidor för företag</title>
+<meta name="claude:search" content="Hemsida för designstudion Angel DigiSign med tjänster, portfolio, process, pris och kontaktformulär. Mörk, minimalistisk design med guldfärgade detaljer.">
+<meta name="description" content="Angel DigiSign är en digital designstudio för webbdesign, utveckling av hemsidor och digital presentation för företag. Från 2 500 kr.">
+<meta property="og:title" content="Angel DigiSign">
+<meta property="og:description" content="Webbdesign och hemsidor för företag.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0a09;--ivory:#ebe3d3;--muted:#a59d8f;--gold:#b89c64;--line:rgba(235,227,211,.13);--serif:"Cormorant Garamond",Georgia,serif;--sans:Manrope,system-ui,sans-serif;--pad:clamp(22px,5vw,80px);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--ivory);font:300 16px/1.75 var(--sans);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:1px solid var(--gold);outline-offset:4px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:rgba(11,10,9,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{height:76px;padding:0 clamp(20px,3vw,48px);display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{font:500 19px var(--serif);letter-spacing:.2em;white-space:nowrap}
+nav{display:flex;gap:clamp(18px,2.2vw,38px);font-size:13.5px;white-space:nowrap}
+nav a{color:var(--muted);padding:6px 0;border-bottom:1px solid transparent;transition:.3s}
+nav a:hover,nav a.on{color:var(--ivory);border-color:var(--gold)}
+.btn{display:inline-block;border:1px solid var(--gold);padding:13px 30px;font:400 14px var(--sans);color:var(--ivory);background:none;cursor:pointer;transition:background .35s,color .35s}
+.btn:hover{background:var(--gold);color:var(--bg)}
+.small{padding:8px 20px;font-size:13px}
+.text{border-bottom:1px solid var(--line);padding:8px 0;font-size:14px;transition:.3s}.text:hover{border-color:var(--gold)}
+#menu{display:none;background:none;border:0;color:var(--ivory);font:400 14px var(--sans);padding:10px 0;cursor:pointer}
+section{padding:clamp(96px,13vw,190px) var(--pad);border-bottom:1px solid var(--line)}
+h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(3.1rem,8.6vw,8.4rem);letter-spacing:-.015em;max-width:11em}
+h2{font-size:clamp(2.5rem,5vw,4.6rem)}
+h3{font-size:clamp(1.7rem,2.6vw,2.3rem);font-weight:400}
+p{color:var(--muted);max-width:34em}
+#hem{min-height:calc(88vh - 76px);display:flex;flex-direction:column;justify-content:center;padding-top:80px;padding-bottom:80px}
+.sign{width:min(520px,70%);margin:12px 0 30px;fill:none;stroke:var(--gold);stroke-width:1.2}
+.sign path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s .4s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.intro{display:flex;justify-content:space-between;align-items:flex-end;gap:36px;flex-wrap:wrap}
+.actions{display:flex;gap:32px;align-items:center;flex-wrap:wrap}
+.split{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,7vw,120px);align-items:start}
+.row{border-top:1px solid var(--line);padding:36px 0;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.row:last-child{border-bottom:1px solid var(--line)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:28px;flex-wrap:wrap;margin-bottom:80px}
+.works{display:grid;grid-template-columns:7fr 5fr;gap:clamp(24px,4vw,64px)}
+.works figure:nth-child(even){margin-top:100px}
+.salong{background:linear-gradient(160deg,#3a2b2d,#171112)}
+.gym{background:linear-gradient(200deg,#262a30,#0f1113)}
+.bygg{background:linear-gradient(160deg,#35302a,#14120f)}
+.butik{background:linear-gradient(200deg,#2a2534,#121016)}
+.word{font:300 clamp(2.4rem,5vw,4.4rem)/1.1 var(--serif)}
+.art{aspect-ratio:4/5;position:relative;overflow:hidden;display:grid;place-items:center;text-align:center}
+.art>div{transition:transform .8s ease}.art:hover>div{transform:scale(1.04)}
+.bar-koncept{background:radial-gradient(ellipse at 50% 100%,#4a2620,#1b100e 70%)}
+.bar-koncept i{display:block;width:clamp(150px,22vw,300px);aspect-ratio:2/3;border:1px solid var(--gold);border-radius:200px 200px 0 0;display:grid;place-items:center;font:400 clamp(2rem,4vw,3.8rem)/1.05 var(--serif)}
+.tra-koncept{background:linear-gradient(#202820,#111611)}
+.tra-koncept strong{font:300 clamp(2.4rem,5vw,4.6rem) var(--serif);display:block;border-block:1px solid rgba(235,227,211,.35);padding:12px 24px}
+figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-top:22px;flex-wrap:wrap}
+figcaption span{color:var(--muted);font-size:13px}
+ol{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border-top:1px solid var(--line)}
+li{padding:34px 28px 0 0;position:relative}
+li::before{content:"";position:absolute;top:-4px;left:0;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+li b{display:block;font:300 3.4rem/1 var(--serif);color:var(--gold);margin-bottom:28px}
+li h3{font-size:1.65rem;margin-bottom:12px}
+.tiers{margin:64px 0 48px}
+.tier{display:grid;grid-template-columns:1fr 2fr auto;gap:28px;align-items:baseline;border-top:1px solid var(--line);padding:36px 0}
+.tier:last-child{border-bottom:1px solid var(--line)}
+.price{font:300 clamp(2.2rem,4vw,3.4rem)/1 var(--serif);white-space:nowrap;text-align:right}
+.price small{font-size:.42em;color:var(--gold);margin-right:.5em}
+@media(max-width:760px){.tier{grid-template-columns:1fr;gap:12px}.price{text-align:left}}
+.lead{font:300 clamp(1.7rem,3vw,2.7rem)/1.35 var(--serif);color:var(--ivory)}
+.lead+p{margin-top:34px}
+label{display:block;font-size:13px;color:var(--muted);margin-bottom:30px}
+input,textarea{display:block;width:100%;background:none;border:0;border-bottom:1px solid var(--line);color:var(--ivory);font:300 17px var(--sans);padding:10px 0;border-radius:0;transition:border-color .3s}
+input:focus,textarea:focus{border-color:var(--gold);outline:0}
+textarea{resize:vertical;min-height:110px}
+.hp{display:none}
+#status{margin-top:20px;color:var(--ivory)}
+.note{font-size:13px;margin-bottom:28px}
+footer{padding:54px var(--pad);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.js .rv{opacity:0;transform:translateY(20px);transition:opacity 1s,transform 1s}
+.js .rv.in{opacity:1;transform:none}
+@media(max-width:1079px){
+#menu{display:block}.bar .small{display:none}
+nav{display:none;position:absolute;left:0;right:0;top:76px;flex-direction:column;gap:6px;background:var(--bg);padding:24px var(--pad) 40px;border-bottom:1px solid var(--line);max-height:calc(100dvh - 76px);overflow:auto}
+nav.open{display:flex}
+nav a{font:300 2rem var(--serif);color:var(--ivory);align-self:flex-start}
+}
+@media(max-width:760px){
+.split,.works,.row{grid-template-columns:1fr}
+.works figure:nth-child(even){margin-top:0}
+.row{gap:12px}
+ol{grid-template-columns:1fr;border:0;margin-top:56px}
+li{border-left:1px solid var(--line);padding:0 0 48px 28px}li::before{top:14px;left:-4px}
+li b{margin-bottom:14px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}.sign path{animation:none;stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<header>
+<div class="bar">
+<a class="logo" href="#hem">ANGEL DIGISIGN</a>
+<nav id="nav" aria-label="Huvudmeny">
+<a href="#hem">Hem</a><a href="#tjanster">Tjänster</a><a href="#portfolio">Portfolio</a><a href="#process">Vår process</a><a href="#priser">Priser</a><a href="#om">Om oss</a><a href="#kontakt">Kontakt</a>
+</nav>
+<a class="btn small" href="#kontakt">Kontakta oss</a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Meny</button>
+</div>
+</header>
+<main>
+<section id="hem">
+<h1>Hemsidor som gör ert företag rättvisa</h1>
+<svg class="sign" viewBox="0 0 520 50" aria-hidden="true"><path pathLength="1" d="M2 34C90 22 190 18 262 25c40 5 22 22-2 18-30-6 6-36 74-36 46 0 40 24 84 22 34-2 62-16 100-22"/></svg>
+<div class="intro">
+<p>Angel DigiSign är en digital designstudio. Vi formger och utvecklar hemsidor med omsorg om varje detalj.</p>
+<div class="actions"><a class="btn" href="#kontakt">Starta ett projekt</a><a class="text" href="#portfolio">Se våra koncept</a></div>
+</div>
+</section>
+
+<section id="tjanster" class="split">
+<h2 class="rv">Tjänster</h2>
+<div>
+<div class="row rv"><h3>Webbdesign</h3><p>Formgivning som utgår från ert varumärke och gör det lätt för besökaren att förstå vad ni erbjuder.</p></div>
+<div class="row rv"><h3>Utveckling av hemsidor</h3><p>Snabba, responsiva hemsidor med ren kod som fungerar lika bra i mobilen som på datorn.</p></div>
+<div class="row rv"><h3>Digital presentation</h3><p>Struktur, text och bild som visar ert företag på ett sammanhållet och trovärdigt sätt.</p></div>
+</div>
+</section>
+
+<section id="portfolio">
+<div class="head rv"><h2>Portfolio</h2><p>Egna designkoncept som visar hur vi kan arbeta.</p></div>
+<div class="works">
+<figure class="rv">
+<div class="art bar-koncept" role="img" aria-label="Designkoncept för en restaurang"><div><i>Bar<br>&amp; kök</i></div></div>
+<figcaption><h3>Restaurang och bar</h3><span>Eget koncept</span></figcaption>
+</figure>
+<figure class="rv">
+<div class="art tra-koncept" role="img" aria-label="Designkoncept för ett snickeri"><div><strong>Snickeri</strong></div></div>
+<figcaption><h3>Hantverksföretag</h3><span>Eget koncept</span></figcaption>
+</figure>
+<figure class="rv"><div class="art salong" role="img" aria-label="Designkoncept för en frisörsalong"><div class="word">Salong</div></div><figcaption><h3>Frisör och skönhet</h3><span>Eget koncept</span></figcaption></figure>
+<figure class="rv"><div class="art gym" role="img" aria-label="Designkoncept för ett gym"><div class="word">Träning</div></div><figcaption><h3>Gym och hälsa</h3><span>Eget koncept</span></figcaption></figure>
+<figure class="rv"><div class="art bygg" role="img" aria-label="Designkoncept för en byggfirma"><div class="word">Bygg</div></div><figcaption><h3>Byggfirma</h3><span>Eget koncept</span></figcaption></figure>
+<figure class="rv"><div class="art butik" role="img" aria-label="Designkoncept för en butik"><div class="word">Butik</div></div><figcaption><h3>Butik och handel</h3><span>Eget koncept</span></figcaption></figure>
+</div>
+</section>
+
+<section id="process">
+<h2 class="rv">Vår process</h2>
+<ol>
+<li class="rv"><b>1</b><h3>Första kontakt</h3><p>Ni berättar om företaget, målet med hemsidan och era önskemål.</p></li>
+<li class="rv"><b>2</b><h3>Planering och design</h3><p>Vi bestämmer struktur och innehåll och tar fram ett designförslag.</p></li>
+<li class="rv"><b>3</b><h3>Utveckling</h3><p>Designen byggs till en fungerande hemsida som testas på olika skärmar.</p></li>
+<li class="rv"><b>4</b><h3>Leverans och lansering</h3><p>Ni godkänner resultatet och hemsidan publiceras.</p></li>
+</ol>
+</section>
+
+<section id="priser">
+<h2 class="rv">Priser</h2>
+<div class="tiers">
+<div class="tier rv"><h3>Enkel</h3><p>En sida med kontaktformulär och en ändringsrunda.</p><div class="price">2 500 kr</div></div>
+<div class="tier rv"><h3>Vanlig</h3><p>Upp till 4 sidor, grundläggande SEO och två ändringsrundor.</p><div class="price"><small>från</small>4 500 kr</div></div>
+<div class="tier rv"><h3>Större</h3><p>Upp till 6 sidor, mer anpassad design och hjälp med texter.</p><div class="price"><small>från</small>6 500 kr</div></div>
+</div>
+<p class="rv" style="margin-bottom:36px">Ni får veta slutpriset innan arbetet börjar.</p>
+<a class="btn rv" href="#kontakt">Begär offert</a>
+</section>
+
+<section id="om" class="split">
+<h2 class="rv">Om oss</h2>
+<div class="rv">
+<p class="lead">Vi är en modern digital designstudio som tror på kvalitet framför genvägar.</p>
+<p>Hos oss får ni personlig service genom hela projektet och en professionell hemsida som är byggd för just ert företag.</p>
+</div>
+</section>
+
+<section id="kontakt" class="split">
+<div class="rv"><h2 style="margin-bottom:28px">Ska vi prata om er hemsida?</h2><p>Berätta kort om ert företag och vad ni behöver, så återkommer vi inom två vardagar. Det kostar inget att fråga.</p><p style="margin-top:32px"><a class="text" href="tel:+46700660998">070-066 09 98</a><br><a class="text" href="mailto:angelandinsson55@gmail.com">angelandinsson55@gmail.com</a><br><a class="text" href="https://www.instagram.com/angel_digisign009/" target="_blank" rel="noopener">Instagram: @angel_digisign009</a></p></div>
+<form class="rv" name="kontakt" method="POST" action="https://formsubmit.co/angelandinsson55@gmail.com">
+<input type="hidden" name="_subject" value="Ny förfrågan från hemsidan">
+<input type="hidden" name="_template" value="table">
+<label class="hp">Lämna tomt<input name="_honey" tabindex="-1" autocomplete="off"></label>
+<label>Namn<input name="namn" autocomplete="name" required></label>
+<label>E-post<input type="email" name="email" autocomplete="email" required></label>
+<label>Företag (valfritt)<input name="foretag" autocomplete="organization"></label>
+<label>Om projektet<textarea name="meddelande" required></textarea></label>
+<p class="note">Uppgifterna används bara för att besvara er förfrågan.</p>
+<button class="btn" type="submit">Skicka förfrågan</button>
+<p id="status" role="status"></p>
+</form>
+</section>
+</main>
+<footer><span class="logo">ANGEL DIGISIGN</span><span>© 2026 Angel DigiSign</span><a href="#hem">Till toppen</a></footer>
+<script>
+const nav=document.getElementById('nav'),menu=document.getElementById('menu');
+function setMenu(o){nav.classList.toggle('open',o);menu.setAttribute('aria-expanded',o);menu.textContent=o?'Stäng':'Meny'}
+menu.onclick=()=>setMenu(!nav.classList.contains('open'));
+nav.onclick=e=>{if(e.target.tagName==='A')setMenu(false)};
+addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+if('IntersectionObserver'in window){
+document.documentElement.classList.add('js');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)nav.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-45% 0px -50%'});
+document.querySelectorAll('main section').forEach(s=>spy.observe(s));
+}
+const form=document.querySelector('form'),status=document.getElementById('status');
+form.onsubmit=async e=>{
+e.preventDefault();
+if(location.protocol==='file:'||/claude|localhost/.test(location.hostname)){status.textContent='Förhandsvisning: formuläret fungerar, men inget skickas förrän sidan är publicerad på Netlify.';return}
+const b=form.querySelector('button');b.disabled=true;status.textContent='Skickar…';
+try{
+const r=await fetch('https://formsubmit.co/ajax/angelandinsson55@gmail.com',{method:'POST',headers:{Accept:'application/json'},body:new FormData(form)});
+const d=await r.json();
+if(!r.ok||String(d.success)!=='true')throw 0;
+form.reset();status.textContent='Tack! Er förfrågan är skickad.';
+}catch{status.textContent='Förfrågan kunde inte skickas. Försök igen om en stund.'}
+b.disabled=false;
+};
+</script>
+</body>
+</html>
